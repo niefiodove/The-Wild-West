@@ -1,0 +1,2 @@
+public class Shotgun : RangedWeapon
+{}
